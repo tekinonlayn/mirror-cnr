@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Mirror-CNR: code, frozen noise-area law and per-slice results for label-free intracranial hemorrhage localization on non-contrast head CT"
+version: 1.0.0
+date-released: 2026-12-13
+doi: 10.5281/zenodo.25151912
+repository-code: "https://github.com/tekinonlayn/mirror-cnr"
+url: "https://doi.org/10.5281/zenodo.25151912"
+license: MIT
+type: software
+authors:
+  - family-names: "Bayat Toksöz"
+    given-names: "Seda"
+    orcid: "https://orcid.org/0000-0002-8427-9971"
+    affiliation: "Iğdır University"
+  - family-names: "Işık"
+    given-names: "Gültekin"
+    orcid: "https://orcid.org/0000-0003-3037-5586"
+    affiliation: "Iğdır University"
+keywords:
+  - non-contrast CT
+  - intracranial hemorrhage
+  - contrast-to-noise ratio
+  - Rose criterion
+  - label-free localization
+  - MedSAM2

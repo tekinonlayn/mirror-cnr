@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.npz
+results.jsonl
+masks/
+ctich_slices/

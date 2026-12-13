@@ -1,0 +1,5 @@
+numpy>=1.24
+scipy>=1.10
+pydicom>=2.4
+nibabel>=5.0
+# MedSAM2 (install from https://github.com/bowang-lab/MedSAM2, which brings torch and sam2)
