@@ -124,6 +124,11 @@ If you use Mirror-CNR, please cite the paper:
 The code and per-slice results can be cited through the Zenodo record (https://doi.org/10.5281/zenodo.25151912);
 `CITATION.cff` lists both.
 
+## Funding
+
+This work was supported by the Scientific and Technological Research Council of Türkiye (TÜBİTAK) under the 3501
+Career Development Program, grant number 125E601.
+
 ## License
 
 MIT (code). The datasets keep their own licences.
