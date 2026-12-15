@@ -12,11 +12,11 @@ authors:
   - family-names: "Bayat Toksöz"
     given-names: "Seda"
     orcid: "https://orcid.org/0000-0002-8427-9971"
-    affiliation: "Iğdır University"
+    affiliation: "Department of Computer Engineering and High-Performance Computing & Artificial Intelligence Laboratory (HIPERLAB), Iğdır University"
   - family-names: "Işık"
     given-names: "Gültekin"
     orcid: "https://orcid.org/0000-0003-3037-5586"
-    affiliation: "Iğdır University"
+    affiliation: "Department of Computer Engineering and High-Performance Computing & Artificial Intelligence Laboratory (HIPERLAB), Iğdır University"
 keywords:
   - non-contrast CT
   - intracranial hemorrhage
@@ -24,3 +24,21 @@ keywords:
   - Rose criterion
   - label-free localization
   - MedSAM2
+preferred-citation:
+  type: article
+  title: "A calibrated mirror contrast-to-noise ratio localizes intracranial hemorrhage on non-contrast CT without labels or fine-tuning"
+  authors:
+    - family-names: "Bayat Toksöz"
+      given-names: "Seda"
+      orcid: "https://orcid.org/0000-0002-8427-9971"
+    - family-names: "Işık"
+      given-names: "Gültekin"
+      orcid: "https://orcid.org/0000-0003-3037-5586"
+  year: 2026
+  journal: "arXiv preprint"
+  doi: 10.48550/arXiv.2612.20688
+  url: "https://arxiv.org/abs/2612.20688"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.20688"
+      description: "arXiv identifier"

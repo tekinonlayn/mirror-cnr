@@ -1,5 +1,6 @@
 # Mirror-CNR
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.20688-b31b1b.svg)](https://arxiv.org/abs/2612.20688)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25151912.svg)](https://doi.org/10.5281/zenodo.25151912)
 
 Label-free localization of intracranial hemorrhage on non-contrast head CT with a frozen segmentation model.
@@ -12,11 +13,11 @@ a detection threshold. Nothing is trained and no label from the target dataset i
 ![Mirror-CNR on a TEKNOFEST-2021 hemorrhage slice](docs/pipeline.png)
 
 This package accompanies the paper by Seda Bayat Toksöz and Gültekin Işık (Iğdır University) that introduces
-Mirror-CNR.
+Mirror-CNR (arXiv:2612.20688).
 
 - Code repository: https://github.com/tekinonlayn/mirror-cnr
 - Archived release (Zenodo): https://doi.org/10.5281/zenodo.25151912
-- Preprint: listed in the Zenodo record and in the repository description once available.
+- Paper (preprint): https://arxiv.org/abs/2612.20688
 
 ## Main results (preregistered)
 
@@ -102,6 +103,26 @@ No image data, masks or boxes are included. The per-slice results are derived fr
   lesion labels, ground-truth areas, Dice values and evaluation-set membership are left out and can be recomputed
   with `scripts/prepare_ctich.py` and `scripts/evaluate_ctich.py` by anyone with access. The code is shared in line
   with the licence's requirement to share the code behind published results.
+
+## Citation
+
+If you use Mirror-CNR, please cite the paper:
+
+```bibtex
+@misc{bayattoksoz2026calibrated,
+  author        = {Bayat Toks{\"o}z, Seda and I{\c{s}}{\i}k, G{\"u}ltekin},
+  title         = {A calibrated mirror contrast-to-noise ratio localizes intracranial hemorrhage on non-contrast {CT}
+                   without labels or fine-tuning},
+  year          = {2026},
+  eprint        = {2612.20688},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2612.20688}
+}
+```
+
+The code and per-slice results can be cited through the Zenodo record (https://doi.org/10.5281/zenodo.25151912);
+`CITATION.cff` lists both.
 
 ## License
 
